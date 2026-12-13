@@ -13,3 +13,14 @@ variable "virtual_network_details" {
 variable "subnet_details" {
     description = "Details of the subnet"
 }
+variable "network_interface_details" {
+    description = "Details of the network interface"
+}
+
+variable "virtual_machine_details" {
+    description = "Details of the virtual machine"
+}
+
+variable "network_security_group_details" {
+    description = "Details of the network security group"
+}

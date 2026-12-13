@@ -24,3 +24,24 @@ subnet_details = {
   virtual_network_name = "dev-vnet"
   address_prefixes     = ["172.143.1.0/27"]
 }
+
+network_interface_details = {
+  name                = "dev-nic"
+  location            = "Central India"
+  resource_group_name = "rg-demo-centind"
+}
+
+virtual_machine_details = {
+  name                = "dev-vm"
+  resource_group_name = "rg-demo-centind"
+  location            = "Central India"
+  size                = "Standard_D4_v5"
+  admin_username      = "azureuser"
+  admin_password      = "azurevm@2026"
+}
+
+network_security_group_details = {
+  name                = "dev-nsg"
+  location            = "Central India"
+  resource_group_name = "rg-demo-centind"
+}

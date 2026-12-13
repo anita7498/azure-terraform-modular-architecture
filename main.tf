@@ -17,3 +17,15 @@ module "subnet" {
   source = "./azurerm_subnet"
   subnet_detail = var.subnet_details
 }
+
+module "network_interface" {
+  source = "./azurerm_network_interface"
+  nic_detail = var.network_interface_details
+  ip_subnet_id = module.subnet.subnet_id
+}
+
+module "virtual_machine" {
+  source = "./azurerm_virtual_machine"
+  vm_detail = var.virtual_machine_details
+  nic_ids =  module.network_interface.nic_id
+}

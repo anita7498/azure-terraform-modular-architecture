@@ -5,7 +5,7 @@ resource "azurerm_network_interface" "dev-nic" {
 
   ip_configuration {
     name                          = "private"
-    subnet_id                     = var.ip_subnet_id
+    subnet_id                     = data.azurerm_subnet.dev-subnet-data.id
     private_ip_address_allocation = "Dynamic"
     public_ip_address_id          = var.pip_id
   }

@@ -22,18 +22,20 @@ module "subnet" {
 }
 
 module "network_interface" {
-  source       = "./azurerm_network_interface"
-  nic_detail   = var.network_interface_details
-  ip_subnet_id = module.subnet.subnet_id
-  pip_id       = module.public_ip.public_ip_id
+  depends_on = [module.subnet]
+  source     = "./azurerm_network_interface"
+  nic_detail = var.network_interface_details
+  pip_id     = module.public_ip.public_ip_id
 }
 
 module "network_security_group" {
+  depends_on = [ module.resource_group ]
   source     = "./azurerm_network_security_group"
   nsg_detail = var.network_security_group_details
 }
 
 module "virtual_machine" {
+  depends_on = [ module.subnet ]
   source    = "./azurerm_virtual_machine"
   vm_detail = var.virtual_machine_details
   nic_ids   = module.network_interface.nic_id
@@ -41,6 +43,7 @@ module "virtual_machine" {
 }
 
 module "public_ip" {
+  depends_on       = [ module.resource_group ]
   source           = "./azurerm_public_ip"
   public_ip_detail = var.public_ip_details
 }

@@ -4,7 +4,7 @@ This project uses Terraform and local modules to provision an Azure Linux VM wit
 
 ## Azure VM Architecture
 
-<img width="506" height="567" alt="flat vm landing zone" src="https://github.com/user-attachments/assets/bf990b4f-ffd8-476b-b861-976f21e93c33" />
+<img width="650" height="550" alt="flat vm landing zone" src="https://github.com/user-attachments/assets/bf990b4f-ffd8-476b-b861-976f21e93c33" />
 
 ## Workflow
 

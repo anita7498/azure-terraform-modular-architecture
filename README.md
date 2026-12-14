@@ -4,6 +4,10 @@ This project uses Terraform and local modules to provision an Azure Linux VM wit
 
 ## Workflow
 
+## Azure VM Architecture
+<img width="1006" height="667" alt="flat vm landing zone" src="https://github.com/user-attachments/assets/bf990b4f-ffd8-476b-b861-976f21e93c33" />
+
+
 1. `terraform.tfvars` supplies configuration values to the root variables.
 2. The root `main.tf` calls each local module and passes its input values.
 3. Terraform creates the resource group, storage, network, subnet, public IP, and NSG. The NIC looks up the subnet and attaches the public IP.

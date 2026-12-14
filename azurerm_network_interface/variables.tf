@@ -5,3 +5,7 @@ variable "nic_detail" {
 variable "ip_subnet_id" {
   description = "ID of the subnet"
 }
+
+variable "pip_id" {
+  description = "ID of public ip address"
+}

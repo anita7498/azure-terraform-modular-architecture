@@ -45,3 +45,9 @@ network_security_group_details = {
   location            = "Central India"
   resource_group_name = "rg-demo-centind"
 }
+
+public_ip_details = {
+  name                = "dev-vm-pip"
+  resource_group_name = "rg-demo-centind"
+  location            = "Central India"
+}

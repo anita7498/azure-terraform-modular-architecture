@@ -24,3 +24,7 @@ variable "virtual_machine_details" {
 variable "network_security_group_details" {
     description = "Details of the network security group"
 }
+
+variable "public_ip_details" {
+   description = "Details of the public IP Address" 
+}

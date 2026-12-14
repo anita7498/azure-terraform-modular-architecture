@@ -22,3 +22,8 @@ resource "azurerm_linux_virtual_machine" "dev-vm" {
     version   = "latest"
   }
 }
+
+resource "azurerm_network_interface_security_group_association" "nsg-nic-association" {
+  network_interface_id      = var.nic_ids
+  network_security_group_id = var.nsg_id
+}

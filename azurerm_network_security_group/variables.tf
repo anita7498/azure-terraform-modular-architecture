@@ -1,3 +1,3 @@
-variable "nsg-detail" {
-  
-}
+variable "nsg_detail" {
+  description = "Details of the network security group"
+    }

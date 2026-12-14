@@ -1,7 +1,7 @@
 resource "azurerm_network_security_group" "dev-nsg" {
-  name                = var.nsg-detail.name
-  location            = var.nsg-detail.location
-  resource_group_name = var.nsg-detail.resource_group_name
+  name                = var.nsg_detail.name
+  location            = var.nsg_detail.location
+  resource_group_name = var.nsg_detail.resource_group_name
 
   security_rule {
     name                       = "Allow-ssh"
@@ -13,9 +13,5 @@ resource "azurerm_network_security_group" "dev-nsg" {
     destination_port_ranges     = ["22", "80"]
     source_address_prefix      = "*"
     destination_address_prefix = "*"
-  }
-
-  tags = {
-    environment = "development"
   }
 }

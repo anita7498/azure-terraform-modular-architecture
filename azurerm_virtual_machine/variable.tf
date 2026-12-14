@@ -3,5 +3,9 @@ variable "vm_detail" {
 }
 
 variable "nic_ids" {
-  
+  description = "The IDs of the network interfaces"
+  type       = string
+}
+variable "nsg_id" {
+  description = "The ID of the network security group"
 }

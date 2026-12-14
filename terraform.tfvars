@@ -4,7 +4,7 @@ resource_group_details = {
 }
 
 storage_account_details = {
-  name                     = "storageacctv2centind"
+  name                     = "storageacctv3centind"
   resource_group_name      = "rg-demo-centind"
   location                 = "Central India"
   account_tier             = "Standard"
@@ -35,7 +35,7 @@ virtual_machine_details = {
   name                = "dev-vm"
   resource_group_name = "rg-demo-centind"
   location            = "Central India"
-  size                = "Standard_D4_v5"
+  size                = "Standard_B2ls_v2"
   admin_username      = "azureuser"
   admin_password      = "azurevm@2026"
 }
